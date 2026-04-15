@@ -1,6 +1,5 @@
 # Logos-de-Canales-locales
 
-![Logo del Canal](Canal5Argueta.png)
 <img width="250" height="250" alt="Canal 5 Argueta" src="https://github.com/user-attachments/assets/bc156240-85cb-4d9b-baa4-0115a4e2ec6b" />
 <img width="250" height="250" alt="Canal 4 Unión" src="https://github.com/user-attachments/assets/bb9d5eb0-5227-48ba-95f7-69f944464458" />
 <img width="250" height="250" alt="Canal 10 Sololá" src="https://github.com/user-attachments/assets/d7aaa421-2073-4c5e-8195-6f9342846c66" />
